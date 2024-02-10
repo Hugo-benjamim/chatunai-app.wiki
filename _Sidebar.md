@@ -1,2 +1,3 @@
 - [Estrutura de prova](Estudo-AWS)
 - [Básico de cloud](Estudo-AWS#o-que-é-cloud)
+- [Arquitetura](Arquitetura-AWS)
