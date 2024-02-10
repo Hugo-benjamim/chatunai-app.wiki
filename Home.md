@@ -1,1 +1,1 @@
-Welcome to the chatunai-app wiki!
+Básico e estrutura da prova: [aqui](Estudo-AWS.MD)
