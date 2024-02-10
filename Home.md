@@ -1,1 +1,1 @@
-Básico e estrutura da prova: [aqui](Estudo-AWS.MD)
+Básico e estrutura da prova: [aqui](Estudo-AWS)
