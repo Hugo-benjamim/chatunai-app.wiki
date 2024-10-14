@@ -1,6 +1,3 @@
-# Melhores práticas de arquitetura
-
-## AWS well architected framework 
 Alguns links para acesso mais rápido:  
 [link do geral](https://aws.amazon.com/pt/architecture/well-architected)  
 [link das informações do framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
@@ -47,3 +44,14 @@ Alguns links para acesso mais rápido:
 ## Well Architected Tool
 Ferramenta que permite aplicar na prática as informações do framework, começa solicitando as informações da nova arquitetura que será construída e vai guiando essa construção através de perguntas e respostas direto no console da AWS.
 É como se fosse um checklist de melhores práticas, ele gera uma série de questões para avaliar sua arquitetura
+
+# AWS Trusted Advisor
+Ferramenta da AWS que faz uma análise no nosso ambiente e nos serviços usados visando oferecer orientações quanto a questões de custos, performance e segurança das aplicações. Essas orientações podem vir do Well architected framework ou de outras fontes.
+
+Disponível no console da AWS, de cara vai executar uma varredura em todos os serviços usados. Focado em cinco grandes pilares:
+
+- Otimização de custos
+- Performance
+- Segurança
+- Tolerância a falhas
+- Limites de serviço, se está utilizando algo além do contratado
