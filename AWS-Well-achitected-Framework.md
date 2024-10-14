@@ -43,3 +43,7 @@ Alguns links para acesso mais rápido:
 - Tag Resources: permite colocar tags a cada recurso e posteriormente acompanhar os custos por cada tag
 - AWS Cost explorer: Explorador na console, permite estimar e monitorar os custos dos recursos utilizados
 - AutoScaling: [link](#Performance-efficiency)
+
+## Well Architected Tool
+Ferramenta que permite aplicar na prática as informações do framework, começa solicitando as informações da nova arquitetura que será construída e vai guiando essa construção através de perguntas e respostas direto no console da AWS.
+É como se fosse um checklist de melhores práticas, ele gera uma série de questões para avaliar sua arquitetura
