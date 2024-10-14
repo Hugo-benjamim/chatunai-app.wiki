@@ -1,6 +1,9 @@
 # Melhores práticas de arquitetura
 
-## AWS well architected framework
+## AWS well architected framework 
+Alguns links para acesso mais rápido:  
+[link do geral](https://aws.amazon.com/pt/architecture/well-architected)  
+[link das informações do framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
 - Documenta um conjunto de regras para verificação se a arquitetura de cloud é a melhor
 - Estrutura de perguntas e respostas para análise da arquitetura cloud.
 - Auxilia na comparação entre a sua arquitetura e a arquitetura ideal recomendada pela AWS
