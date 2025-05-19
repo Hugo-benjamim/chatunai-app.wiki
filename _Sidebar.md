@@ -5,7 +5,7 @@
   <summary>Core Services</summary>
   <ul>
     <li><a href="AWS-Core-Services">serviços</a></li>
-    <li> EC2</li>
+    <li><a href="EC2">EC2</a></li>
     <li> ECS</li>
     <li> Elastic Beanstalk</li>
     <li> Lambda</li>
