@@ -15,16 +15,21 @@ Elastic block store
 
 Disco da máquina virtual, onde armazenam as informações da máquina, sistema operacional, etc
 
-4 tipos de discos, SSD ou HDD
+4 tipos de discos, SSD ou HDD:
+| Tipo | Explicação |
+| :---: | :---: |
+| SSD gp2 | padrão |
+| SSD prov iops | define input output |
+|HDD throughput | grandes armazenamentos e com trocas rápidas, comum para big data |
+| Cold HDD | arquivos, tipo glacier |
 
-SSD gp2 - padrão
+Os discos permitem encriptação e permitem snapshots para facilitar o compartilhamento
 
-SSD prov iops - define input output
+### AMI
+**Amazon Machine Image**: Imagem para a máquina virtual do EC2, é uma distro do linux da versão da Amazon
+Os sistemas operacionais podem ser vários, possuem versões do linux, windows, etc.
 
-HDD throughput - grandes armazenamentos e com trocas rápidas, comum para big data
-
-Cold HDD - arquivos, tipo glacier
-
-Permite encriptação
-
-Permite snapshots
+### Instância
+Possuem diversos tipos de máquinas, com quantidades especificas de RAM, CPU e rede. Versão gratuita é mais fraca. Diversas configurações como IP público, grupo de rede, etc  
+Key pair define a forma de acesso à maquina, é uma chave de segurança para que consigamos conectar na máquina, estilo chave ssh do git.  
+Podemos criar security groups para ter redes de computadores conectados, é o firewall que faz o controle do acesso
