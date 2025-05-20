@@ -7,6 +7,7 @@
 - [Serviços gerais Lambda e monitoramento](Serviços-integrados)
 - [Rede, cloud front, load balancing](Cloudfront-e-load-balancing)
 - [Dev-tools e Beanstalk](Dev-tools--e-Beanstalk)
+- [Rekognition e mensageria](Rekognition-e-Mensageria)
 <details>
   <summary>Core Services</summary>
   <ul>
