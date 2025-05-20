@@ -6,6 +6,7 @@
 - [Banco de dados](Banco-de-dados)
 - [Serviços gerais Lambda, cloudWatch e CloudTrail](Serviços-integrados)
 - [Rede, cloud front, load balancing](Cloudfront-e-load-balancing)
+- [Dev-tools e Beanstalk](Dev-tools--e-Beanstalk)
 <details>
   <summary>Core Services</summary>
   <ul>
