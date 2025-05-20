@@ -4,7 +4,7 @@
 - [S3](S3)
 - [VPC](VPC)
 - [Banco de dados](Banco-de-dados)
-- [Serviços gerais](Serviços-integrados)
+- [Serviços gerais Lambda, cloudWatch e CloudTrail](Serviços-integrados)
 <details>
   <summary>Core Services</summary>
   <ul>
