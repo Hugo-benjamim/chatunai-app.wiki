@@ -36,3 +36,8 @@ Por exemplo, ele cria uma cópia do banco e atualiza constantemente para outra A
 ### Amazon Aurora
 Banco de dados relacional, criado pela AWS e compatível com postgres e mysql.  
 Podem ser gerenciados pela aws ou manualmente a parte de infra, com alta escalabilidade. Pode ser serverless, deixando para a aws provisionar a infra de acordo com a necessidade
+
+
+## Redshift
+Banco de dados não relacional, estrutura colunar com grande capacidade de armazenamento e requisições. Muito útil para big date e data lakes, processa grandes informações em quantidade e velocidade.  
+Custo baseado no uso, proporcionando até petabytes de armazenamento e leitura, configuração de infra orquestrada pela própria AWS. O redshift é ótimo para grandes quantidades de dados
