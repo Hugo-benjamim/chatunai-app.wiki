@@ -2,6 +2,7 @@
 - [Básico de cloud](Estudo-AWS#o-que-é-cloud)
 - [AWS Well Architected Framework e Advisor](AWS-Well-achitected-Framework)
 - [S3](S3)
+- [VPC](VPC)
 <details>
   <summary>Core Services</summary>
   <ul>
