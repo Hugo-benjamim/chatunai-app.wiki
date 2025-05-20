@@ -9,3 +9,17 @@ Lambdas são microServiços, conceito de function as a service, executa só a fu
 
 ### Linguagens suportadas
 > Node, Python, Java, C#, Ruby, Go
+
+## Cloud Trail
+É o log interno do aws, registra quem fez o que em qual recurso e quando. Registra tudo usado dentro da conta. Muito útil para governança e auditoria.  
+Registra informações via Console, SDK, CLI e APIs de serviços, monitoramento completo de todas as atividades na conta. Por isso permite criação de trilhas para facilitação das buscas, podem ser criadas regras para coletas mais fáceis.  
+Permite armazenamento em um bucket S3 dos logs, facilitando a análise posterior ou para casos de auditoria ou histórico, pode integrar com AWS Athena que gera insights baseado em dados.
+> Cloudtrail para auditoria
+
+Pode ser usado como trigger para lambdas dependendo do log gerado, facilitando automação. Pode mandar os logs para o cloudwatch também e cloudwatch events para gerar triggers nessa ferramenta. Salva as informações em JSON com id, data, usuário, etc.
+
+## CloudWatch
+Ferramenta de monitoração dos RECURSOS da aws, como logs de usuários, etc. Ferramenta para observability e métricas padrões ou customizadas para acompanhamento ou disparos de alarmes dependendo dos resultados.  
+**Cloudwatch events**: eventos gerados pelos logs, pode criar automações para por exemplo escalar mais máquinas caso as métricas passem de determinado valor
+> Coletar dados -> Monitorar a saúde das aplicações -> Agir com os events -> Analisar as métricas do passado
+Bom para analises de otimizações de recursos ou detecção de bugs, usei bastante.
