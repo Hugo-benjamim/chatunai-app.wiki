@@ -5,6 +5,7 @@
 - [VPC](VPC)
 - [Banco de dados](Banco-de-dados)
 - [Serviços gerais Lambda, cloudWatch e CloudTrail](Serviços-integrados)
+- [Rede, cloud front, load balancing](Cloudfront-e-load-balancing)
 <details>
   <summary>Core Services</summary>
   <ul>
