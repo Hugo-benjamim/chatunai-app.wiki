@@ -3,7 +3,7 @@ Tipos de rede:
 **Padrão**: Criada na criação de uma conta, é criada uma em cada região, com configurações básicas mas com possibilidade de adicionar novas funcionalidades  
 **Não Padrão**: Redes adicionais diferentes da padrão, customizável por região
 
-**Sub nets**: para cada uma das zonas de disponibilidade, South America tem 3 por exemplo AZ-1,2, etc. Pode ser customizada de modo individual:
+**Sub nets**: para cada uma das zonas de disponibilidade, South America tem 3 por exemplo AZ-1,2, etc. Pode ser customizada de modo individual:  
 ![image](https://github.com/user-attachments/assets/fc29d64f-7b42-49c2-87bc-a27809d648c2)
 
 ### Elementos
