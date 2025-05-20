@@ -23,3 +23,12 @@ Ferramenta de monitoração dos RECURSOS da aws, como logs de usuários, etc. Fe
 **Cloudwatch events**: eventos gerados pelos logs, pode criar automações para por exemplo escalar mais máquinas caso as métricas passem de determinado valor
 > Coletar dados -> Monitorar a saúde das aplicações -> Agir com os events -> Analisar as métricas do passado
 Bom para analises de otimizações de recursos ou detecção de bugs, usei bastante.
+
+## Xray
+AWS xray facilita a análise de comportamento, é como se fosse um tableau dos logs gerados no CloudWatch. Cria um mapa dos serviços e mostra de maneira gráfico o estado dos serviços fornecidos. Esse mapa é muito útil para situações de aplicações grandes com muitos serviços, facilita essa análise para identificar problemas ou pontos de melhoria. É o cloudwatch melhorado que permite uma visão estratégica.  
+
+> Visão estratégica e com zoom out dos comportamentos dos serviços e aplicações
+
+**Traces**: Coleta todas as chamadas que ocorreram em determinada execução, junta os logs do cloudWatch. facilita o rastreamento de problemas.
+Necessita que seja inicializado (instrumentalizado) em cada um dos recursos usados, seja no EC2, Lambdas, BeanStalk, etc. Integrado com os bancos de dados redshift, rds e Dynamo.  
+Detecta latência nas chamadas também.
