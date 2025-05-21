@@ -36,3 +36,6 @@ Podemos criar security groups para ter redes de computadores conectados, é o fi
 
 # AWS Compute Optimizer
 É uma espécie de advisor que usa machine learning para detectar e sugerir otimizações no uso da computação, como melhor distribuição do EC2, ou instâncias EBS ou tráfego de rede. Analisa métricas de utilização dos usuários
+
+# Kinesis
+É um serviço de computação, mas é serverless que processa em tempo real quantidades enormes de dados, faz ingestão, processamento e retorna análises. Bom para IoT, Big Data e coisas do tipo.
