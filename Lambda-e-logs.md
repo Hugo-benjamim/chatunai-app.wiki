@@ -31,7 +31,8 @@ Pode ser usado como trigger para lambdas dependendo do log gerado, facilitando a
 Ferramenta de monitoração dos RECURSOS da aws, como logs de usuários, etc. Ferramenta para observability e métricas padrões ou customizadas para acompanhamento ou disparos de alarmes dependendo dos resultados.  
 **Cloudwatch events**: eventos gerados pelos logs, pode criar automações para por exemplo escalar mais máquinas caso as métricas passem de determinado valor
 > Coletar dados -> Monitorar a saúde das aplicações -> Agir com os events -> Analisar as métricas do passado
-Bom para analises de otimizações de recursos ou detecção de bugs, usei bastante.
+Bom para analises de otimizações de recursos ou detecção de bugs, usei bastante.  
+Ira disparar alertas quando a conta superar o budget
 
 ## Xray
 AWS xray facilita a análise de comportamento, é como se fosse um tableau dos logs gerados no CloudWatch. Cria um mapa dos serviços e mostra de maneira gráfico o estado dos serviços fornecidos. Esse mapa é muito útil para situações de aplicações grandes com muitos serviços, facilita essa análise para identificar problemas ou pontos de melhoria. É o cloudwatch melhorado que permite uma visão estratégica.  
