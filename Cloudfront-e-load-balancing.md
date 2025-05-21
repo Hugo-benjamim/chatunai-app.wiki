@@ -11,3 +11,6 @@ Suporta diversas ferramentas para balanceamento de tráfego.
 
 ### Auto Scaling
 Capacidade das máquinas EC2 de serem escaladas de forma automática. Para isso é necessário criar um grupo de máquinas e o critério para a escala. Pode escalar baseado em uso de CPU ou excesso de tráfego. Escala tanto pra cima quanto para baixo
+
+## API gateway
+Serviço para versionamento de APIs, permite criar versões e ir evoluindo as APIs
