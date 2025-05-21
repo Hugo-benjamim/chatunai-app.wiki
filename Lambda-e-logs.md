@@ -13,6 +13,9 @@ Lambdas são microServiços, conceito de function as a service, executa só a fu
 ## AWS Step Functions
 Gerencia e orquestra as requisições dos lambdas
 
+## AWS Glue
+Serve como cola, brincadeira, funciona para receber uma entrada e processar ela para adaptar a necessidade dentro do sistema, muito similar aos helpers do typescript. É um serviço de ETL( extraction, transformation and loading). Muito do serviço de data engeenering de pegar um dado e transformar em um formato que seja útil e utilizável
+
 ## Cloud Trail
 É o log interno do aws, registra quem fez o que em qual recurso e quando. Registra tudo usado dentro da conta. Muito útil para governança e auditoria.  
 Registra informações via Console, SDK, CLI e APIs de serviços, monitoramento completo de todas as atividades na conta. Por isso permite criação de trilhas para facilitação das buscas, podem ser criadas regras para coletas mais fáceis.  
