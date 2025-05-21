@@ -42,3 +42,9 @@ Podem ser gerenciados pela aws ou manualmente a parte de infra, com alta escalab
 ## Redshift
 Banco de dados não relacional, estrutura colunar com grande capacidade de armazenamento e requisições. Muito útil para big date e data lakes, processa grandes informações em quantidade e velocidade.  
 Custo baseado no uso, proporcionando até petabytes de armazenamento e leitura, configuração de infra orquestrada pela própria AWS. O redshift é ótimo para grandes quantidades de dados
+
+## Neptune
+Serviço de banco de dados em grafo para questões diferentes como redes sociais
+
+# Athena
+O athena é para facilitar a busca e criar querys eficientes de forma serverless, cria estrutura de dados para facilitar a recuperação ou agilizar o retorno de arquivos do S3
