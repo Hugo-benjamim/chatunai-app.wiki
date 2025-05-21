@@ -26,3 +26,9 @@ Necessita de configuração, não vem por padrão, tem três estruturas principa
 **Rules**: Conjunto de conditions, facilita a gestão e integra e agrupa as condições. É um "and" de conditions
 
 **Web ACL**: Access Control List, conjunto de rules que toma ações baseadas nas regras que foram violadas ou passaram com sucesso. Pode ser Allow, block ou count, as rules são executadas na ordem, então se uma rule que tem allow é aceita ela pode seguir para a próxima rule
+
+# Certificate Manager
+Permite a criação e gerenciamento dos certificados dos sites, permitindo assim a criação de criptografias
+
+# Cognito
+Para controle de acessos a aplicações
