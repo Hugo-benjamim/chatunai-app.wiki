@@ -14,3 +14,6 @@ Capacidade das máquinas EC2 de serem escaladas de forma automática. Para isso 
 
 ## API gateway
 Serviço para versionamento de APIs, permite criar versões e ir evoluindo as APIs
+
+## AWS WaveLength
+Serviço de rede para conexões ultra rápidas para aplicações que necessitam de baixa latência, leva mini servidores para as torres de celular para deixar o acesso ainda mais rápido e diminuir a latência, é uma evolução ainda das zonas de disponibilidade do CloudFront. Excelente para IoT e realidade aumentada.
