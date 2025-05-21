@@ -4,6 +4,9 @@ Modelo de IA para reconhecimento de padrões em imagens e vídeos. Consegue dete
 É utilizado através de uma API, enviando uma imagem ou um vídeo. Muito útil para reconhecimento facial para acessar aplicações.
 Oferece os seguintes serviços: Detecção de objetos e cenas, moderação de putaria, Análise facial, Reconhecimento de celebridades, reconhecimento de escrita e comparação de imagem com banco de imagens para detecção de fraudes
 
+# Amazon Comprehend
+Para Analisar de textos, consegue traduzir e interpretar linguagem natural, é uma IA que pode analisar inclusive qual o sentimento expresso através dos textos fornecidos.
+
 # QuickSight
 É uma ferramenta de machine learning para criar dashboards de Business inteligence (BI), similar ao powerBI
 
