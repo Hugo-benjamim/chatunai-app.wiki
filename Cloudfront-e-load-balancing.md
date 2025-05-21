@@ -17,3 +17,6 @@ Serviço para versionamento de APIs, permite criar versões e ir evoluindo as AP
 
 ## AWS WaveLength
 Serviço de rede para conexões ultra rápidas para aplicações que necessitam de baixa latência, leva mini servidores para as torres de celular para deixar o acesso ainda mais rápido e diminuir a latência, é uma evolução ainda das zonas de disponibilidade do CloudFront. Excelente para IoT e realidade aumentada.
+
+## Elastic IP
+É uma forma de disponibilizar um IP na nuvem de forma que você tenha um IP "constante" para exposição na internet mas que possa trocar internamente de acordo com a necessidade
