@@ -10,6 +10,9 @@ Lambdas são microServiços, conceito de function as a service, executa só a fu
 ### Linguagens suportadas
 > Node, Python, Java, C#, Ruby, Go
 
+## AWS Step Functions
+Gerencia e orquestra as requisições dos lambdas
+
 ## Cloud Trail
 É o log interno do aws, registra quem fez o que em qual recurso e quando. Registra tudo usado dentro da conta. Muito útil para governança e auditoria.  
 Registra informações via Console, SDK, CLI e APIs de serviços, monitoramento completo de todas as atividades na conta. Por isso permite criação de trilhas para facilitação das buscas, podem ser criadas regras para coletas mais fáceis.  
