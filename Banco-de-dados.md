@@ -24,7 +24,8 @@ Pode ser rodado local, possui triggers para quando acontecer alterações no ban
 ## RDS
 Relational database service: Serviço de bancos de dados relacionais, suporta 6 diferentes SGBDs:
 > Postgre, Mysql, oracle, Amazon Aurora, MariaDB e SQL Server  
-Segue as melhores práticas de infra para que não precisemos nos preocupar, usam discos de IOPS do EBS
+Segue as melhores práticas de infra para que não precisemos nos preocupar, usam discos de IOPS do EBS.  
+Tem um limite de 100 Snapshots manuais por região.
 
 ### read Replicas
 Relacionado a performance do banco. Cria snapshots do banco de dados para leitura em outras zonas de disponibilidade. Para que diminua a latência, pode ter read replicas em outras regiões ou end nodes para que reduza a latência. Em caso de indisponibilidade do banco principal as requisições podem ser atendidas pelas réplicas  
