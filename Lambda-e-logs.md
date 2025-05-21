@@ -13,6 +13,9 @@ Lambdas são microServiços, conceito de function as a service, executa só a fu
 ## AWS Step Functions
 Gerencia e orquestra as requisições dos lambdas
 
+## AWS EventBridge
+É um barramento para gestão de eventos, gerencia e roteia da melhor maneira para direcionar para os consumidores, é serverless.
+
 ## AWS Glue
 Serve como cola, brincadeira, funciona para receber uma entrada e processar ela para adaptar a necessidade dentro do sistema, muito similar aos helpers do typescript. É um serviço de ETL( extraction, transformation and loading). Muito do serviço de data engeenering de pegar um dado e transformar em um formato que seja útil e utilizável
 
