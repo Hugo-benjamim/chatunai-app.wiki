@@ -33,3 +33,6 @@ Os sistemas operacionais podem ser vários, possuem versões do linux, windows, 
 Possuem diversos tipos de máquinas, com quantidades especificas de RAM, CPU e rede. Versão gratuita é mais fraca. Diversas configurações como IP público, grupo de rede, etc  
 Key pair define a forma de acesso à maquina, é uma chave de segurança para que consigamos conectar na máquina, estilo chave ssh do git.  
 Podemos criar security groups para ter redes de computadores conectados, é o firewall que faz o controle do acesso
+
+# AWS Compute Optimizer
+É uma espécie de advisor que usa machine learning para detectar e sugerir otimizações no uso da computação, como melhor distribuição do EC2, ou instâncias EBS ou tráfego de rede. Analisa métricas de utilização dos usuários
