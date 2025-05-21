@@ -48,3 +48,6 @@ Serviço de banco de dados em grafo para questões diferentes como redes sociais
 
 # Athena
 O athena é para facilitar a busca e criar querys eficientes de forma serverless, cria estrutura de dados para facilitar a recuperação ou agilizar o retorno de arquivos do S3
+
+# Data Exchange
+Conceito muito similar ao Open Finance, permite disponibilizar ou recuperar dados de terceiros de forma segura através da internet.
