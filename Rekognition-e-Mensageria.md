@@ -43,3 +43,6 @@ Permite compartilhamento de filas e criptografia.
 Muito útil para e-mail marketing, e-mails transacionais como aqueles "não responda", emails massivos como para notificações.  
 Pode receber e-mails em massa e tomar decisões baseadas em triggers, isso é útil para detectar e filtrar respostas de usuários e etc.  
 Alta escalabilidade, você paga pelo que usa. Reputação de remetente através do SES. Integração com serviços da aws.
+
+# AMazon MQ
+Message Queue, integra com o ApacheMQ e rabbitMQ para garantir interoperabilidade com sistemas antigos. É uma solução escalável para troca de mensagens de diferentes aplicativos distribuidos, diferente do SQS ele é mais completo e tem mais integrações
