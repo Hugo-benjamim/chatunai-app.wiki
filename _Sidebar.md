@@ -9,6 +9,7 @@
 - [Dev-tools e Beanstalk](Dev-tools--e-Beanstalk)
 - [Rekognition e mensageria](Rekognition-e-Mensageria)
 - [Route e CloudFormation](Route-e-CloudFormation)
+- [Resumo segurança](Recursos-de-segurança)
 <details>
   <summary>Core Services</summary>
   <ul>
