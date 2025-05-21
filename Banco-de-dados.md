@@ -7,6 +7,7 @@ Os três principais são:
 | Dynamo DB | Serverless, noSQL |
 | RDS | Relacional, alta performance e baixo custo, pode ser usado Postgre, Mysql, oracle, Amazon Aurora, MariaDB e SQL Server |
 | RedShift | Dataware house, não é relacional, colunar, usado para big data, criação de data lakes |
+| Neptune | Banco de dados em grafo |
 
 ## Dynamo DB
 Banco de dados mais utilizado na AWS, é não relacional, baseada em chave valor. Parece um arquivo JSON.  
