@@ -1,8 +1,11 @@
 # Rekognition
 
-Modelo de IA para reconhecimento de padrões em imagens e vídeos. Consegue detectar features como por exemplo um céu, um chapéu, etc. Coleta e categoriza essas informações.
+Modelo de IA para reconhecimento de padrões em imagens e vídeos. Consegue detectar features como por exemplo um céu, um chapéu, etc. Coleta e categoriza essas informações.  
 É utilizado através de uma API, enviando uma imagem ou um vídeo. Muito útil para reconhecimento facial para acessar aplicações.
 Oferece os seguintes serviços: Detecção de objetos e cenas, moderação de putaria, Análise facial, Reconhecimento de celebridades, reconhecimento de escrita e comparação de imagem com banco de imagens para detecção de fraudes
+
+# QuickSight
+É uma ferramenta de machine learning para criar dashboards de Business inteligence (BI), similar ao powerBI
 
 # AWS Config
 Serviço que fornece uma visão detalhada das configurações dos recursos utilizados pela conta. Gerencia todas as configurações dos recursos que você utiliza, por exemplo se você cria uma configuração para um bucket s3 ela fica gerenciada pelo aws config.  
