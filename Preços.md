@@ -6,7 +6,7 @@ Dados de entrada não são cobrados, não cobra upload, cobra na saída
 > Cobrança com três grandes pilares: Armazenamento, computação e rede
 
 Acesso sempre ao /pricing
-**Calculadora de preços** agora abrange tudo
+**Calculadora de preços** agora abrange tudo, e tem três tipos de cobrança ao EC2, on demand, reserved e spot que é o método de leilão bom para processamentos batchs e coisas não urgentes
 
 ## Modelo free tier
 Costuma cair na prova, nível gratuito tem uma quantidade específica de uso nos produtos.
