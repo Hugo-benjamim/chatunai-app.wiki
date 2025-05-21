@@ -22,3 +22,6 @@ A parte de monitoramento pode fazer previsões (forecasting) do custo mensal bas
 
 ### Baseado em uso
 Pode ser analisando um grupo de serviços ou num serviço em particular, como por exemplo uso dos buckets. Pode-se criar alertas baseados em custo atual e forecasts também
+
+# Cost explorer
+Ferramenta para facilitar a projeção e estimativa do custo de uma infraestrutura a qualquer momento
