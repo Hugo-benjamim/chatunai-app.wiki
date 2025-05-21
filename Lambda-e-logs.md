@@ -31,6 +31,7 @@ Pode ser usado como trigger para lambdas dependendo do log gerado, facilitando a
 Ferramenta de monitoração dos RECURSOS da aws, como logs de usuários, etc. Ferramenta para observability e métricas padrões ou customizadas para acompanhamento ou disparos de alarmes dependendo dos resultados.  
 **Cloudwatch events**: eventos gerados pelos logs, pode criar automações para por exemplo escalar mais máquinas caso as métricas passem de determinado valor
 > Coletar dados -> Monitorar a saúde das aplicações -> Agir com os events -> Analisar as métricas do passado
+
 Bom para analises de otimizações de recursos ou detecção de bugs, usei bastante.  
 Ira disparar alertas quando a conta superar o budget
 
