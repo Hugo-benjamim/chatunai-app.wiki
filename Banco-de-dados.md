@@ -52,3 +52,6 @@ O athena é para facilitar a busca e criar querys eficientes de forma serverless
 
 # Data Exchange
 Conceito muito similar ao Open Finance, permite disponibilizar ou recuperar dados de terceiros de forma segura através da internet.
+
+# EMR
+Elastic MapReduce é um serviço de big data, é uma plataforma para se utilizar de frameworks de big data como hadoop, Spark, Hive entre outros
