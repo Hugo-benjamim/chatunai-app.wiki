@@ -12,6 +12,7 @@
 | Security Groups | Firewall para acesso ao EC2 e bancos de dados |
 | ACL | Controle de acesso na rede |
 | Route53 | proteção no dns e rotas |
+| Macie | É uma solução de machine learning usada para análise e proteção de dados sensíveis |
 
 Diversos padrões de compliance do mundo são atendidas pela aws, como ISO 9001, PCI DSS, etc.
 
