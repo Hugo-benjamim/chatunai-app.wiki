@@ -1,5 +1,7 @@
 Paga-se pela utilização (pay as you go)
 Desconto por escala, quanto mais usa maior o desconto, a forma de cobrança varia por serviço e regiões.
+> Tipos de cobrança: On demand, Reserved, Spot que é o leilão de commputação não usada e saving plans que são os contratos a longo prazo
+ 
 Alguns serviços tem free tier, gratuidade por alguma capacidade.
 Dados de entrada não são cobrados, não cobra upload, cobra na saída
 
